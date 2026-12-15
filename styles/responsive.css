@@ -1,0 +1,305 @@
+/* ==========================================================================
+   Responsive behaviour (desktop-first, tuned to Bootstrap breakpoints)
+   ========================================================================== */
+@media (max-width: 1199.98px) {
+  .tw-nav__link { 
+    padding: 0 12px; 
+  }
+  .tw-header__inner { 
+    gap: 14px; 
+  }
+  .tw-tiles { 
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 8px; 
+  }
+  .tw-results { 
+    grid-template-columns: repeat(2, minmax(0, 1fr)); 
+  }
+  .tw-detail { 
+    grid-template-columns: minmax(0, 1fr) 300px; 
+  }
+}
+
+@media (max-width: 991.98px) {
+  :root { 
+    --tw-header-h: 64px; 
+    --tw-gutter: 20px; 
+  }
+  .tw-nav, .tw-header__actions .tw-text-link, .tw-header__sep { 
+    display: none; 
+  }
+  .tw-burger { 
+    display: inline-grid; 
+  }
+  .tw-mobile-nav { 
+    display: block; 
+    position: fixed; 
+    inset: var(--tw-header-h) 0 0 0; 
+    z-index: 1025; 
+    background: var(--tw-bg); 
+    padding: 16px var(--tw-gutter); 
+    overflow-y: auto; 
+    border-top: 1px solid var(--tw-divider); 
+  }
+  .tw-mobile-nav a { 
+    display: flex; 
+    align-items: center; 
+    height: 46px; 
+    border-bottom: 1px solid var(--tw-divider); 
+    font-weight: var(--tw-fw-medium); 
+    font-size: 0.9375rem; 
+  }
+  .tw-mobile-nav a.is-active { 
+    color: var(--tw-link-green); 
+    font-weight: var(--tw-fw-bold); 
+  }
+  .tw-city__panel { 
+    position: fixed; 
+    top: calc(var(--tw-header-h) + 8px); 
+    left: 12px; 
+    right: 12px; 
+    width: auto; 
+  }
+  .tw-hero__slide { 
+    min-height: 520px; 
+  }
+  .tw-hero__content { 
+    min-height: 520px; 
+    height: 520px; 
+    bottom: auto; 
+  }
+  .tw-ticket-price { 
+    position: relative; 
+    right: auto; 
+    bottom: auto; 
+    width: calc(100% - var(--tw-gutter) * 2); 
+    max-width: 420px; 
+    margin: 0 var(--tw-gutter) 0 auto; 
+    border-radius: 6px; 
+  }
+  .tw-hero__content { 
+    padding-bottom: 24px; 
+  }
+  .tw-hero { 
+    padding-bottom: 0; 
+  }
+  .tw-hero__after { 
+    display: block; 
+  }
+  .tw-grid-2 { 
+    grid-template-columns: 1fr; 
+  }
+  .tw-listing { 
+    grid-template-columns: 1fr; 
+  }
+  .tw-filters { 
+    position: static; 
+  }
+  .tw-filters-toggle { 
+    display: inline-flex; 
+    margin-bottom: 8px; 
+  }
+  .tw-filters__panel { 
+    display: none; 
+  }
+  .tw-filters__panel.is-open { 
+    display: block; 
+  }
+  .tw-listing__rest { 
+    grid-column: 1; 
+  }
+  .tw-detail { 
+    grid-template-columns: 1fr; 
+  }
+  .tw-aside { 
+    position: static; 
+    order: -1; 
+  }
+  .tw-gallery { 
+    grid-template-columns: 1fr; 
+  }
+  .tw-gallery__side { 
+    display: none; 
+  }
+  .tw-know { 
+    grid-template-columns: repeat(2, 1fr); 
+  }
+  .tw-venue { 
+    grid-template-columns: 1fr; 
+  }
+  .tw-book__split { 
+    grid-template-columns: 1fr; 
+  }
+  .tw-book__main { 
+    justify-content: stretch; 
+    padding-bottom: 24px; 
+  }
+  .tw-book__col { 
+    max-width: none; 
+    padding-inline: var(--tw-gutter); 
+  }
+  .tw-book__side { 
+    border-left: 0; 
+    border-top: 1px solid var(--tw-divider); 
+    order: -1; 
+    padding-bottom: 20px; 
+  }
+  .tw-book__side-in { 
+    position: static; 
+    max-width: none; 
+  }
+  .tw-start { 
+    grid-template-columns: 1fr; 
+    gap: 28px; 
+  }
+  .tw-why, .tw-glance__grid { 
+    grid-template-columns: 1fr; 
+  }
+  .tw-diff { 
+    grid-template-columns: 1fr; 
+  }
+  .tw-principles { 
+    grid-template-columns: 1fr; 
+  }
+  .tw-principles::before { 
+    display: none; 
+  }
+  .tw-principle:nth-child(2n) { 
+    padding-left: 12px; 
+  }
+  .tw-principle { 
+    border-bottom: 1px solid var(--tw-divider); 
+  }
+  .tw-about-hero__in { 
+    padding-bottom: 110px; 
+  }
+  .tw-about-hero__pills { 
+    gap: 24px; 
+  }
+}
+
+@media (max-width: 767.98px) {
+  .tw-section { 
+    padding-block: 28px; 
+  }
+  .tw-header__inner { 
+    gap: 8px; 
+  }
+  .tw-header__actions { 
+    gap: 4px; 
+  }
+  .tw-header__actions a[aria-label='Search events'] { 
+    display: none; 
+  }
+  .tw-city-btn { 
+    padding: 0 8px; 
+  }
+  .tw-city-btn > svg:last-child, .tw-city-btn__state { 
+    display: none; 
+  }
+  .tw-signin { 
+    white-space: nowrap; 
+  }
+  .tw-logo img { 
+    height: 28px !important; 
+  }
+  .tw-header__actions > .tw-city .tw-city-btn span { 
+    max-width: 92px; 
+    overflow: hidden; 
+    text-overflow: ellipsis; 
+    white-space: nowrap; 
+  }
+  .tw-signin { 
+    padding: 0 12px; 
+  }
+  .tw-tiles { 
+    grid-template-columns: repeat(2, 1fr); 
+  }
+  .tw-results { 
+    grid-template-columns: 1fr; 
+  }
+  .tw-know { 
+    grid-template-columns: 1fr; 
+  }
+  .tw-page-hero { 
+    padding: 28px 0 44px; 
+  }
+  .tw-page-hero h1 { 
+    font-size: 1.75rem; 
+  }
+  .tw-modal-layer { 
+    padding: 0; 
+    align-items: end; 
+  }
+  .tw-modal { 
+    width: 100%; 
+    height: 92vh; 
+    border-radius: var(--tw-radius-lg) var(--tw-radius-lg) 0 0; 
+  }
+  .tw-modal__body { 
+    grid-template-columns: 1fr; 
+    grid-template-rows: auto 1fr; 
+  }
+  .tw-modal__tabs { 
+    grid-auto-flow: column; 
+    padding: 8px 12px; 
+    border-right: 0; 
+    border-bottom: 1px solid var(--tw-border); 
+    overflow-x: auto; 
+  }
+  .tw-modal__tab { 
+    border-radius: 6px; 
+    white-space: nowrap; 
+  }
+  .tw-modal__tab.is-active { 
+    margin-right: 0; 
+  }
+  .tw-two { 
+    grid-template-columns: 1fr; 
+    gap: 0; 
+  }
+  .tw-upi-qr { 
+    grid-template-columns: 1fr; 
+  }
+  .tw-upi-qr__img { 
+    border-right: 0; 
+    border-bottom: 1px solid var(--tw-border); 
+    max-width: 180px; 
+    margin-inline: auto; 
+  }
+  .tw-times { 
+    margin-left: 0; 
+  }
+  .tw-book__footer { 
+    flex-direction: column; 
+    align-items: flex-start; 
+    gap: 4px; 
+  }
+  .tw-start__actions { 
+    flex-wrap: wrap; 
+  }
+  .tw-ready__actions { 
+    flex-wrap: wrap; 
+  }
+  .tw-about-hero__pills { 
+    flex-wrap: wrap; 
+    gap: 16px 24px; 
+  }
+  .tw-tkt { 
+    grid-template-columns: 1fr 104px; 
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { 
+    animation-duration: .01ms !important; 
+    transition-duration: .01ms !important; 
+    scroll-behavior: auto !important; 
+  }
+}
+
+/* Card notches sit half outside their card; 
+keep them from creating sideways scroll */
+.tw-listing, .tw-section { 
+  overflow-x: clip; 
+}
