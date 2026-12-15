@@ -1,0 +1,164 @@
+/* ==========================================================================
+   Ticketwale design tokens
+   Light values are sampled from the Figma export (Ticket.pdf).
+   Dark values keep the same hierarchy and the same brand lime.
+   ========================================================================== */
+:root {
+  /* Brand */
+  --tw-primary: #A8D938;
+  --tw-primary-hover: #99c92c;
+  --tw-primary-ink: #161815;
+  --tw-primary-soft: #f3f8e4;
+  --tw-primary-soft-border: #dcebb2;
+  --tw-eyebrow: #4f7c0a;
+  --tw-link-green: #3f6f06;
+  --tw-success: #1b8a3c;
+  --tw-success-bg: #eaf5ed;
+  --tw-success-border: #cfe7d6;
+  --tw-danger: #e0201f;
+  --tw-danger-bg: #fff5f5;
+  --tw-danger-border: #f4b6b6;
+  --tw-star: #f5b301;
+
+  /* Surfaces */
+  --tw-bg: #ffffff;
+  --tw-surface: #ffffff;
+  --tw-surface-alt: #f7f7f7;
+  --tw-surface-muted: #f9f9f9;
+  --tw-surface-sunken: #f0f0f0;
+  --tw-beige: #eee8d6;
+  --tw-beige-ink: #4a3d12;
+  --tw-dark: #161815;
+  --tw-dark-2: #192610;
+  --tw-dark-ink: #ffffff;
+  --tw-dark-muted: #b9bdb2;
+
+  /* Text */
+  --tw-text: #161815;
+  --tw-text-soft: #3a3d38;
+  --tw-muted: #62665f;
+  --tw-placeholder: #8d918a;
+  --tw-disabled-bg: #e0e0e0;
+  --tw-disabled-ink: #8b8b8b;
+
+  /* Lines */
+  --tw-border: #e7e7e7;
+  --tw-border-strong: #cfcfcf;
+  --tw-divider: #ececec;
+  --tw-focus: #161815;
+
+  /* Listing hero tints (one per section) */
+  --tw-tint-events: #f2b48e;
+  --tw-tint-events-end: #fdf8f4;
+  --tw-tint-movies: #b4a0e0;
+  --tw-tint-movies-end: #f8f6fc;
+  --tw-tint-sports: #7dbdb9;
+  --tw-tint-sports-end: #f3f9f8;
+  --tw-tint-experiences: #e9a1bb;
+  --tw-tint-experiences-end: #fdf6f8;
+
+  /* Shadows & radii */
+  --tw-shadow-xs: 0 1px 2px rgba(22, 24, 21, 0.06);
+  --tw-shadow-sm: 0 2px 8px rgba(22, 24, 21, 0.08);
+  --tw-shadow-md: 0 8px 24px rgba(22, 24, 21, 0.12);
+  --tw-shadow-lg: 0 24px 60px rgba(22, 24, 21, 0.25);
+  --tw-radius-xs: 6px;
+  --tw-radius-sm: 8px;
+  --tw-radius-md: 12px;
+  --tw-radius-lg: 16px;
+  --tw-radius-xl: 20px;
+  --tw-radius-pill: 999px;
+  --tw-overlay: rgba(22, 24, 21, 0.55);
+
+  /* Typography */
+  --tw-font-body: 'Figtree Variable', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --tw-font-title: 'Bricolage Grotesque Variable', 'Figtree Variable', system-ui, sans-serif;
+  --tw-font-display: 'Archivo Variable', 'Arial Black', system-ui, sans-serif;
+  --tw-font-condensed: 'Bebas Neue', 'Arial Narrow', Impact, sans-serif;
+  --tw-fw-regular: 400;
+  --tw-fw-medium: 500;
+  --tw-fw-semibold: 600;
+  --tw-fw-bold: 700;
+  --tw-fs-xs: 0.6875rem;
+  --tw-fs-sm: 0.75rem;
+  --tw-fs-base: 0.875rem;
+  --tw-fs-md: 1rem;
+  --tw-fs-lg: 1.75rem;
+
+  /* Layout */
+  --tw-container: 1390px;
+  --tw-gutter: 15px;
+  --tw-header-h: 72px;
+  --tw-section-gap: 72px;
+
+  /* Motion */
+  --tw-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --tw-t-fast: 140ms var(--tw-ease);
+  --tw-t-base: 220ms var(--tw-ease);
+
+  /* Bootstrap bridge */
+  --bs-body-font-family: var(--tw-font-body);
+  --bs-body-color: var(--tw-text);
+  --bs-body-bg: var(--tw-bg);
+  --bs-border-color: var(--tw-border);
+  --bs-link-color: var(--tw-text);
+  --bs-link-hover-color: var(--tw-text);
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --tw-primary-hover: #b9e450;
+  --tw-primary-soft: #1d2615;
+  --tw-primary-soft-border: #34441f;
+  --tw-eyebrow: #a8d938;
+  --tw-link-green: #b6e04a;
+  --tw-success: #4cc775;
+  --tw-success-bg: #14261b;
+  --tw-success-border: #24402e;
+  --tw-danger: #ff6b69;
+  --tw-danger-bg: #2a1616;
+  --tw-danger-border: #5b2b2b;
+
+  --tw-bg: #0f100e;
+  --tw-surface: #181a17;
+  --tw-surface-alt: #141613;
+  --tw-surface-muted: #131512;
+  --tw-surface-sunken: #22251f;
+  --tw-beige: #1b1c14;
+  --tw-beige-ink: #e8dfb8;
+  --tw-dark: #0a0b09;
+  --tw-dark-2: #132009;
+
+  --tw-text: #f1f3ec;
+  --tw-text-soft: #5a5f58;
+  --tw-muted: #a2a79b;
+  --tw-placeholder: #7b8076;
+  --tw-disabled-bg: #2a2d27;
+  --tw-disabled-ink: #70746a;
+
+  --tw-border: #2b2e28;
+  --tw-border-strong: #43473f;
+  --tw-divider: #262922;
+  --tw-focus: #f1f3ec;
+
+  --tw-tint-events: #5a3a27;
+  --tw-tint-events-end: #0f100e;
+  --tw-tint-movies: #3d3560;
+  --tw-tint-movies-end: #0f100e;
+  --tw-tint-sports: #25504d;
+  --tw-tint-sports-end: #0f100e;
+  --tw-tint-experiences: #5c2c40;
+  --tw-tint-experiences-end: #0f100e;
+
+  --tw-shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.5);
+  --tw-shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.5);
+  --tw-shadow-md: 0 8px 24px rgba(0, 0, 0, 0.55);
+  --tw-shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.7);
+  --tw-overlay: rgba(0, 0, 0, 0.7);
+
+  --bs-body-color: var(--tw-text);
+  --bs-body-bg: var(--tw-bg);
+  --bs-border-color: var(--tw-border);
+  --bs-link-color: var(--tw-text);
+  --bs-link-hover-color: var(--tw-text);
+}
